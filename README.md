@@ -12,6 +12,6 @@ git -C sandbox switch -c practice baseline
 ```
 
 At `baseline` the project has 11 passing tests (`mvn test`).
-On `main` it needs JDK 25; the `baseline` tag still builds with Java 17.
+It needs JDK 25.
 
 MIT licensed, see [`LICENSE`](LICENSE).
